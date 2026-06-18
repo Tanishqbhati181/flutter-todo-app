@@ -68,7 +68,7 @@ class Home extends StatelessWidget {
                     ),
                     child: TextField(
                       controller: _todoController,
-                      style: const TextStyle(color: Colors.white), // Likhne wala text white
+                      style: const TextStyle(color: Colors.white), 
                       decoration: const InputDecoration(
                         hintText: 'Add a new todo item',
                         hintStyle: TextStyle(color: Colors.grey),
@@ -107,7 +107,6 @@ class Home extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 15),
       decoration: BoxDecoration(
-        // Search box color matching the inputs
         color: const Color(0xFF1E293B),
         borderRadius: BorderRadius.circular(15),
       ),
@@ -128,7 +127,7 @@ class Home extends StatelessWidget {
 
   AppBar _buildAppBar() {
     return AppBar(
-      backgroundColor: const Color(0xFF121824), // Matching background
+      backgroundColor: const Color(0xFF121824), 
       elevation: 0,
       title: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,

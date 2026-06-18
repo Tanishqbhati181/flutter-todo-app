@@ -40,7 +40,7 @@ class ToDoItem extends StatelessWidget {
           height: 35,
           width: 35,
           decoration: BoxDecoration(
-            color: const Color(0xFFEF4444).withOpacity(0.2), // Soft red background
+            color: const Color(0xFFEF4444).withOpacity(0.2),
             borderRadius: BorderRadius.circular(8),
           ),
           child: IconButton(
